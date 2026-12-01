@@ -6,4 +6,6 @@
   <a href="https://murmoments.kellisparkl.workers.dev/"><img alt="Мурмоменты" src="https://img.shields.io/badge/%D0%9C%D1%83%D1%80%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-EDA4C6?style=flat-square&amp;logo=github&amp;logoColor=6E2048"></a>
   <a href="https://ksenyanotfound.github.io/THEGOD.github.io/"><img alt="TheGOD" src="https://img.shields.io/badge/TheGOD-F482B8?style=flat-square&amp;logo=github&amp;logoColor=5D143A"></a>
 </p>
+<p align="center">
 <img src="https://i.pinimg.com/originals/ca/76/96/ca76968bf2c50009eeb5917e471193f0.gif">
+</p>
