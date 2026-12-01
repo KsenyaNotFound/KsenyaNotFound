@@ -3,6 +3,6 @@
 
 <p align="center">
   <a href="https://ksenyanotfound.github.io/"><img alt="Мой сайт" src="https://img.shields.io/badge/%D0%9C%D0%BE%D0%B9_%D1%81%D0%B0%D0%B9%D1%82-F9CDE0?style=flat-square&amp;logo=starship&amp;logoColor=7D2854"></a>
-  <a href="https://github.com/KsenyaNotFound/murmoments-static"><img alt="Мурмоменты" src="https://img.shields.io/badge/%D0%9C%D1%83%D1%80%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-EDA4C6?style=flat-square&amp;logo=github&amp;logoColor=6E2048"></a>
+  <a href="https://murmoments.kellisparkl.workers.dev/"><img alt="Мурмоменты" src="https://img.shields.io/badge/%D0%9C%D1%83%D1%80%D0%BC%D0%BE%D0%BC%D0%B5%D0%BD%D1%82%D1%8B-EDA4C6?style=flat-square&amp;logo=github&amp;logoColor=6E2048"></a>
   <a href="https://ksenyanotfound.github.io/THEGOD.github.io/"><img alt="TheGOD" src="https://img.shields.io/badge/TheGOD-F482B8?style=flat-square&amp;logo=github&amp;logoColor=5D143A"></a>
 </p>
