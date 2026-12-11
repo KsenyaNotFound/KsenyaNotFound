@@ -7,5 +7,5 @@
   <a href="https://ksenyanotfound.github.io/THEGOD.github.io/"><img alt="TheGOD" src="https://img.shields.io/badge/TheGOD-F482B8?style=flat-square&amp;logo=github&amp;logoColor=5D143A"></a>
 </p>
 <p align="center">
-<img src="https://i.pinimg.com/originals/ca/76/96/ca76968bf2c50009eeb5917e471193f0.gif](https://media1.tenor.com/m/6T9FrqcAgvUAAAAd/rudy-rudolf-cyrene.gif">
+  <img src="https://media1.tenor.com/m/6T9FrqcAgvUAAAAd/rudy-rudolf-cyrene.gif" alt="Руди, Рудольф и Сирена">
 </p>
